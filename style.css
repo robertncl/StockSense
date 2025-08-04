@@ -1,0 +1,389 @@
+/* Import fonts */
+@import url('https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;500;700&family=Fira+Sans:wght@300;400;500;600&display=swap');
+
+/* Root variables for consistent theming */
+:root {
+    --primary-green: #00D4AA;
+    --secondary-red: #FF4757;
+    --background-dark: #1A1A1A;
+    --surface-dark: #2D2D2D;
+    --text-white: #FFFFFF;
+    --accent-blue: #4834DF;
+    --text-gray: #B8B8B8;
+    --border-gray: #404040;
+}
+
+/* Global styles */
+.stApp {
+    background-color: var(--background-dark);
+    color: var(--text-white);
+    font-family: 'Roboto', sans-serif;
+}
+
+/* Hide Streamlit default elements */
+#MainMenu {visibility: hidden;}
+footer {visibility: hidden;}
+header {visibility: hidden;}
+
+/* Custom title styling */
+.main-title {
+    font-family: 'Fira Sans', sans-serif;
+    font-size: 2.5rem;
+    font-weight: 600;
+    color: var(--text-white);
+    text-align: center;
+    margin-bottom: 2rem;
+    padding: 1rem;
+    background: linear-gradient(135deg, var(--surface-dark), var(--background-dark));
+    border-radius: 10px;
+    border: 1px solid var(--border-gray);
+}
+
+/* Sidebar styling */
+.sidebar-title {
+    font-family: 'Fira Sans', sans-serif;
+    font-size: 1.5rem;
+    font-weight: 500;
+    color: var(--primary-green);
+    margin-bottom: 1rem;
+    text-align: center;
+}
+
+.sidebar-subtitle {
+    font-family: 'Fira Sans', sans-serif;
+    font-size: 1.1rem;
+    font-weight: 500;
+    color: var(--accent-blue);
+    margin-top: 1.5rem;
+    margin-bottom: 0.5rem;
+}
+
+/* Section titles */
+.section-title {
+    font-family: 'Fira Sans', sans-serif;
+    font-size: 1.8rem;
+    font-weight: 500;
+    color: var(--text-white);
+    margin-top: 2rem;
+    margin-bottom: 1rem;
+    padding-bottom: 0.5rem;
+    border-bottom: 2px solid var(--primary-green);
+}
+
+.section-subtitle {
+    font-family: 'Fira Sans', sans-serif;
+    font-size: 1.3rem;
+    font-weight: 500;
+    color: var(--accent-blue);
+    margin-top: 1.5rem;
+    margin-bottom: 1rem;
+}
+
+/* Metric cards */
+.metric-card {
+    background: linear-gradient(135deg, var(--surface-dark), #333333);
+    padding: 1.5rem;
+    border-radius: 10px;
+    border: 1px solid var(--border-gray);
+    text-align: center;
+    margin-bottom: 1rem;
+    transition: all 0.3s ease;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.3);
+}
+
+.metric-card:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 8px 15px rgba(0, 0, 0, 0.4);
+    border-color: var(--primary-green);
+}
+
+.metric-card h3 {
+    font-family: 'Fira Sans', sans-serif;
+    font-size: 1.5rem;
+    font-weight: 600;
+    margin-bottom: 0.5rem;
+    color: var(--text-white);
+}
+
+.metric-card .green {
+    color: var(--primary-green);
+}
+
+.metric-card .red {
+    color: var(--secondary-red);
+}
+
+.metric-card p {
+    font-size: 1rem;
+    color: var(--text-gray);
+    margin: 0;
+}
+
+.metric-card .symbol {
+    font-family: 'Fira Sans', monospace;
+    font-weight: 600;
+    color: var(--accent-blue);
+    font-size: 1.1rem;
+}
+
+/* Streamlit input styling */
+.stTextInput > div > div > input {
+    background-color: var(--surface-dark);
+    color: var(--text-white);
+    border: 2px solid var(--border-gray);
+    border-radius: 8px;
+    font-family: 'Roboto', sans-serif;
+    padding: 0.75rem;
+    transition: border-color 0.3s ease;
+}
+
+.stTextInput > div > div > input:focus {
+    border-color: var(--primary-green);
+    box-shadow: 0 0 0 2px rgba(0, 212, 170, 0.2);
+}
+
+/* Selectbox styling */
+.stSelectbox > div > div > select {
+    background-color: var(--surface-dark);
+    color: var(--text-white);
+    border: 2px solid var(--border-gray);
+    border-radius: 8px;
+    font-family: 'Roboto', sans-serif;
+}
+
+/* Radio button styling */
+.stRadio > div {
+    background-color: var(--surface-dark);
+    padding: 1rem;
+    border-radius: 8px;
+    border: 1px solid var(--border-gray);
+}
+
+/* Checkbox styling */
+.stCheckbox > label {
+    color: var(--text-white);
+    font-family: 'Roboto', sans-serif;
+}
+
+/* Button styling */
+.stButton > button {
+    background: linear-gradient(135deg, var(--primary-green), #00B891);
+    color: var(--text-white);
+    border: none;
+    border-radius: 8px;
+    padding: 0.75rem 1.5rem;
+    font-family: 'Fira Sans', sans-serif;
+    font-weight: 500;
+    font-size: 1rem;
+    transition: all 0.3s ease;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.2);
+}
+
+.stButton > button:hover {
+    background: linear-gradient(135deg, #00B891, var(--primary-green));
+    transform: translateY(-2px);
+    box-shadow: 0 6px 12px rgba(0, 0, 0, 0.3);
+}
+
+/* Download button styling */
+.stDownloadButton > button {
+    background: linear-gradient(135deg, var(--accent-blue), #3742FA);
+    color: var(--text-white);
+    border: none;
+    border-radius: 8px;
+    padding: 0.75rem 1.5rem;
+    font-family: 'Fira Sans', sans-serif;
+    font-weight: 500;
+    transition: all 0.3s ease;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.2);
+}
+
+.stDownloadButton > button:hover {
+    background: linear-gradient(135deg, #3742FA, var(--accent-blue));
+    transform: translateY(-2px);
+    box-shadow: 0 6px 12px rgba(0, 0, 0, 0.3);
+}
+
+/* Dataframe styling */
+.stDataFrame {
+    background-color: var(--surface-dark);
+    border-radius: 10px;
+    border: 1px solid var(--border-gray);
+    overflow: hidden;
+}
+
+/* Metric styling */
+.stMetric {
+    background-color: var(--surface-dark);
+    padding: 1rem;
+    border-radius: 8px;
+    border: 1px solid var(--border-gray);
+    transition: all 0.3s ease;
+}
+
+.stMetric:hover {
+    border-color: var(--primary-green);
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+}
+
+/* Spinner styling */
+.stSpinner > div {
+    border-color: var(--primary-green) !important;
+}
+
+/* Alert styling */
+.stAlert {
+    background-color: var(--surface-dark);
+    border-radius: 8px;
+    border-left: 4px solid var(--primary-green);
+    color: var(--text-white);
+    font-family: 'Roboto', sans-serif;
+}
+
+.stError {
+    border-left-color: var(--secondary-red);
+}
+
+.stSuccess {
+    border-left-color: var(--primary-green);
+}
+
+.stInfo {
+    border-left-color: var(--accent-blue);
+}
+
+/* Sidebar styling */
+.css-1d391kg {
+    background-color: var(--surface-dark);
+    border-right: 2px solid var(--border-gray);
+}
+
+/* Hide hamburger menu */
+.css-14xtw13.e8zbici0 {
+    display: none;
+}
+
+/* Progress bar styling */
+.stProgress > div > div > div {
+    background-color: var(--primary-green);
+}
+
+/* Tab styling */
+.stTabs [data-baseweb="tab-list"] {
+    gap: 2px;
+}
+
+.stTabs [data-baseweb="tab"] {
+    background-color: var(--surface-dark);
+    color: var(--text-white);
+    border-radius: 8px 8px 0 0;
+    border: 1px solid var(--border-gray);
+    font-family: 'Fira Sans', sans-serif;
+    font-weight: 500;
+}
+
+.stTabs [aria-selected="true"] {
+    background-color: var(--primary-green);
+    color: var(--background-dark);
+}
+
+/* Expander styling */
+.streamlit-expanderHeader {
+    background-color: var(--surface-dark);
+    color: var(--text-white);
+    border: 1px solid var(--border-gray);
+    border-radius: 8px;
+    font-family: 'Fira Sans', sans-serif;
+    font-weight: 500;
+}
+
+.streamlit-expanderContent {
+    background-color: var(--surface-dark);
+    border: 1px solid var(--border-gray);
+    border-top: none;
+    border-radius: 0 0 8px 8px;
+}
+
+/* Custom scrollbar */
+::-webkit-scrollbar {
+    width: 8px;
+    height: 8px;
+}
+
+::-webkit-scrollbar-track {
+    background: var(--background-dark);
+}
+
+::-webkit-scrollbar-thumb {
+    background: var(--border-gray);
+    border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+    background: var(--primary-green);
+}
+
+/* Responsive design */
+@media (max-width: 768px) {
+    .main-title {
+        font-size: 2rem;
+        padding: 0.75rem;
+    }
+    
+    .section-title {
+        font-size: 1.5rem;
+    }
+    
+    .metric-card {
+        padding: 1rem;
+    }
+    
+    .metric-card h3 {
+        font-size: 1.3rem;
+    }
+}
+
+/* Loading animation */
+@keyframes pulse {
+    0% {
+        opacity: 1;
+    }
+    50% {
+        opacity: 0.5;
+    }
+    100% {
+        opacity: 1;
+    }
+}
+
+.loading {
+    animation: pulse 1.5s ease-in-out infinite;
+}
+
+/* Chart container styling */
+.js-plotly-plot, .plotly {
+    background-color: var(--background-dark) !important;
+}
+
+/* Success/Error message styling */
+.success-message {
+    color: var(--primary-green);
+    font-weight: 500;
+    font-family: 'Fira Sans', sans-serif;
+}
+
+.error-message {
+    color: var(--secondary-red);
+    font-weight: 500;
+    font-family: 'Fira Sans', sans-serif;
+}
+
+/* Interactive hover effects */
+.hover-effect {
+    transition: all 0.3s ease;
+}
+
+.hover-effect:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 8px 15px rgba(0, 0, 0, 0.3);
+}
